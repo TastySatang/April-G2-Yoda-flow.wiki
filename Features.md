@@ -1,4 +1,5 @@
 # Yoda Flow
+A clone of Stack Overflow but with an emphases on Star Wars instead of coding questions
 ## Main Features
 ### Ask Questions
 * Users can click a button that creates a new question
