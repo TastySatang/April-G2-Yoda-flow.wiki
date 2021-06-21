@@ -18,7 +18,7 @@
 * That user can then navigate to the question and views its answers, or answer it themselves
 ## Stretch Features
 ### Bonus: Comment on Questions / Answers
-* Users can make comments on all questions or answers
+* Logged in users can make comments on all questions or answers
 * All users can view all the comments on questions and answers
 ### Bonus: Question Categories
 ### Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
