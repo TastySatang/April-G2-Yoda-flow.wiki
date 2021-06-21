@@ -1,9 +1,21 @@
 # Yoda Flow
 ## Main Features
-* Ask Questions
-* Answer Questions
-* Upvote / Downvote Answer
-* Search for Questions
+### * Ask Questions
+* Users can click a button that creates a new question
+* That button generates a form for the new question
+* Then they click a submit button that posts that question and it appears on the website
+### Answer Questions
+* Users can click a reply button on a question
+* That button generates a form for the answer
+* Then they click a submit button that posts an answers to the question
+### Upvote / Downvote Answer
+* When an answer is posted, an upvote button and downvote button appears with it
+* Users can click an upvote button to agree with the button or the downvote button to disagree
+* A number will appear besides the question showing how many upvotes it has, it will be negative if downvoted
+### Search for Questions
+* There is a search bar in the navigation where users can search for questions
+* When a query is made to the database of questions, it shows a list of questions
+* That user can then navigate to the question and views its answers, or answer it themselves
 ## Stretch Features
 * Bonus: Question Categories
 * Bonus: Comment on Questions / Answers
