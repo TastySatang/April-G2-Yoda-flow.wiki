@@ -12,10 +12,12 @@ A clone of Stack Overflow but with an emphases on Star Wars instead of coding qu
 * Users can click a button that creates a new question
 * That button generates a form for the new question
 * Then they click a submit button that posts that question and it appears on the website
+* Logged in users can edit and delete their own questions
 ### Answer Questions
 * Users can click a reply button on a question
 * That button generates a form for the answer
 * Then they click a submit button that posts an answers to the question
+* Logged in users can edit and delete their own answers to the questions.
 ### Upvote / Downvote Answer
 * When an answer is posted, an upvote button and downvote button appears with it
 * Users can click an upvote button to agree with the button or the downvote button to disagree
