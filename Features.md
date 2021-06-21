@@ -1,6 +1,6 @@
 # Yoda Flow
 ## Main Features
-### * Ask Questions
+### Ask Questions
 * Users can click a button that creates a new question
 * That button generates a form for the new question
 * Then they click a submit button that posts that question and it appears on the website
