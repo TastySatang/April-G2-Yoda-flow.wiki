@@ -17,8 +17,8 @@
 * When a query is made to the database of questions, it shows a list of questions
 * That user can then navigate to the question and views its answers, or answer it themselves
 ## Stretch Features
-### Bonus: Question Categories
 ### Bonus: Comment on Questions / Answers
 * Users can make comments on all questions or answers.
+### Bonus: Question Categories
 ### Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
 ### Bonus: Code Snippets in Answers
