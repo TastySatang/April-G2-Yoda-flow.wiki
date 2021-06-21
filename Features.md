@@ -1,7 +1,7 @@
 # Yoda Flow
 A clone of Stack Overflow but with an emphases on Star Wars instead of coding questions
 ## Main Features
-###New account creation, log in, log out, and guest/demo login
+### New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like asking question and answers).
