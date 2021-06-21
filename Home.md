@@ -1,4 +1,5 @@
 # Yoda Flow Project
+A clone of Stack Overflow but with an emphases on Star Wars instead of coding questions
 
 ## [Feature List](https://github.com/TastySatang/April-G2-Yoda-flow/wiki/Features)
 A list of the MVP features we will add to our project
