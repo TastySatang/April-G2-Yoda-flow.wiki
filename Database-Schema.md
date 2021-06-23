@@ -40,7 +40,7 @@
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
 | userId | int | not null, foreign key |
-| questionId | int | foreign key|
+| questionId | int | not null, foreign key|
 | upvote | boolean | not null |
 
 * `userId` references `users` table
@@ -52,7 +52,7 @@
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
 | userId | int | not null, foreign key |
-| answerId | int | foreign key| 
+| answerId | int | not null, foreign key| 
 | upvote | boolean | not null |
 
 * `userId` references `users` table
