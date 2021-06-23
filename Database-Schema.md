@@ -34,19 +34,28 @@
 * `userId` references `users` table
 * `questionId` references `questions` table
 
-## `votes`
+## `questionVotes`
 
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
 | userId | int | not null, foreign key |
 | questionId | int | foreign key|
-| answersId | int | foreign key| 
 | upvote | boolean | not null |
-
 
 * `userId` references `users` table
 * `questionId` references `questions` table
+
+## `answerVotes`
+
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id         |     integer      |    not null, primary key    |
+| userId | int | not null, foreign key |
+| answersId | int | foreign key| 
+| upvote | boolean | not null |
+
+* `userId` references `users` table
 * `answersId` references `answer` table
 
 # Schema Image
