@@ -1,1 +1,2 @@
-# Database Schema![](https://dbdiagram.io/d/60d3b70bdd6a5971481cbbaf)
+# Database Schema!
+![](https://prnt.sc/16i9vuu)
