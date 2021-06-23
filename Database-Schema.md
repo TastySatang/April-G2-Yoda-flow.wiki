@@ -52,11 +52,11 @@
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
 | userId | int | not null, foreign key |
-| answersId | int | foreign key| 
+| answerId | int | foreign key| 
 | upvote | boolean | not null |
 
 * `userId` references `users` table
-* `answersId` references `answer` table
+* `answerId` references `answer` table
 
 # Schema Image
 ![schema img](https://i.imgur.com/DEPcNC5.png)
