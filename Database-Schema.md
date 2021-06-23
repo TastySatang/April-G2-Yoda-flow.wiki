@@ -19,7 +19,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `userId `references users table
+* `userId `references `users` table
 
 ## `answers`
 | column name | data type | details |
@@ -31,8 +31,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* `userId` references users table
-* `questionId` references questions table
+* `userId` references `users` table
+* `questionId` references `questions` table
 
 ## `votes`
 
@@ -45,9 +45,9 @@
 | upvote | boolean | not null |
 
 
-* `userId` references users table
-* `questionId` references questions table
-* `answersId` references answer table
+* `userId` references `users` table
+* `questionId` references `questions` table
+* `answersId` references `answer` table
 
 # Schema Image
 ![schema img](https://i.imgur.com/DEPcNC5.png)
