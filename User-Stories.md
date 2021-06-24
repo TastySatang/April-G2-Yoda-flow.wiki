@@ -57,5 +57,5 @@ As an authorized user, I should be able to ask a question to the website about S
 # User Story 4: Answers
 As an authorized user, I should be able to answer someone else's question about Star Wars. When I click "answer" on another users question, a form should appear for me to fill out, then I can post that form to the database which then appears on the website below a question as an answer.
 
-#User Story 5: Votes
+# User Story 5: Votes
 As an authorized user, I should be able to upvote a question or answer I think is good. If I think a question or answer belongs in the sarlacc pit, I can downvote it. The amount of votes a question or answer has should appear to the side of the question or answer.
