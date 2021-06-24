@@ -50,3 +50,12 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 * Are we allowing sign up via OAuth?
 * Do we need a confirmation email?
 * What routes should we use for sign up?
+
+# User Story 3: Questions
+As an authorized user, I should be able to ask a question to the website about Star Wars. Other users can then answer my question. When I click "ask a question" a form should appear for me to fill out, then I can post that form's information to the database which then appears on the website.
+
+# User Story 4: Answers
+As an authorized user, I should be able to answer someone else's question about Star Wars. When I click "answer" on another users question, a form should appear for me to fill out, then I can post that form to the database which then appears on the website below a question as an answer.
+
+#User Story 5: Votes
+As an authorized user, I should be able to upvote a question or answer I think is good. If I think a question or answer belongs in the sarlacc pit, I can downvote it. The amount of votes a question or answer has should appear to the side of the question or answer.
