@@ -25,3 +25,6 @@ This page displays individual questions with associated answers and votes, as we
 * `DELETE /questions/:id/votes`
 * `POST /questions/:id/answers`
 * `DELETE /questions/:id/answers`
+## `/logout`
+This page displays a button if the current user is logged in. If not, they would be redirect to the login page. When the logged in users click on the logout button will end the session and redirect them to the home page('/').
+* `GET /logout`
