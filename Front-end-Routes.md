@@ -26,5 +26,5 @@ This page displays individual questions with associated answers and votes, as we
 * `POST /questions/:id/answers`
 * `DELETE /questions/:id/answers`
 ## `/logout`
-This page displays a button if the current user is logged in. If not, they would be redirect to the login page. When the logged in user clicks on the logout button, it will end the session and redirect them to the home page('/').
+This page displays two buttons, logout button and cancel button, if the current user is logged in. If the user is not logged in, they would be redirect to the login page. If the logged in user clicks on the logout button, it will end the session and redirect them to the home page('/'). If the logged in user clicks on the cancel button, the user would be redirect to the home page('/').
 * `GET /logout`
