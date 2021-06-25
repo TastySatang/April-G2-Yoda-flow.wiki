@@ -33,7 +33,7 @@
 # User Story 3: Questions
 ### Create questions
 * As a logged in user, I want to be able to post new 
-  * When I'm on the /questions page:
+  * When I'm on the `/questions` page:
     * I can write and submit questions.
       * so that I can be the best Star Wars trivia player.
 ### Viewing questions
