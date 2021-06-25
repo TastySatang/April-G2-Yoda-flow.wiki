@@ -9,14 +9,19 @@ This page displays a log in form
 This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
-## `/`
-This page displays the ten most recent questions and their votes, as well as a navigation bar with login/signup or logout buttons. Each question has an edit and delete button if it belongs to the currently logged in user. Also, logged in users can vote the questions on this page.
+
+## '/'
+This landing page shows what the website is about, as well as a navigation bar with login/signup or logout buttons. 
 * `GET /`
 
 ## `/questions`
-This page displays a form with which a logged in user can craft a new question, as well as a navigation bar with login/signup or logout buttons.
+This page displays the ten most recent questions and their votes, as well as a navigation bar with login/signup or logout buttons. Each question has an edit and delete button if it belongs to the currently logged in user. Also, logged in users can vote the questions on this page.
 * `GET /questions`
-* `POST /questions`
+
+## `/questions/new`
+This page displays a form with which a logged in user can craft a new question, as well as a navigation bar with login/signup or logout buttons.
+* `GET /questions/new`
+* `POST /questions/new`
 ## `/questions/:id`
 This page displays individual questions with associated answers and votes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the questions, this page also displays an update and delete button. Logged in users can vote the questions and answers on this page, and can post answers. The logged in owners of those questions and answers can update or delete them.
 * `GET /questions/:id`
