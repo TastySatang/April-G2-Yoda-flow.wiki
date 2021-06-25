@@ -47,34 +47,34 @@
       * So that I don't have to ask and wait for others to answer my Star Wars question.
 ### Updating Questions	
 * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that question appears.
-  * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
      *I can click "Edit" to make permanent changes to the question I have posted.
   *  So that I can fix any errors I make in my questions.
 ### Deleting Questions
 * As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that question appears.
-  * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a question I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # User Story 4: Answers
 ### Create an Answer
 * As a logged in user, I want to be able to post new answer to an already posted question.
-  * When I'm on the /questions/:id page:
+  * When I'm on the `/questions/:id` page:
     * I will have a form to submit an answer for that pages question
       * So that I can share my answers with my friends.
 ### Viewing Answers
 * As a logged in or logged out user, I want to be able to view all the answers of a given question.
-  * When I'm on the /questions:/id page:
+  * When I'm on the `/questions:/id` page:
     * I can view all of the answers to that question and associated up/down votes.
       * So that I can read and get help with that question.
 ### Updating Answers
 * As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that answer appears.
-  * When I'm on the /questions/:id or /users/:id/answers /:id, pages: 
+  * When I'm on the `/questions/:id` or `/users/:id/answers`, pages: 
     * I can click "Edit" to make permanent changes to the answer I have posted.
       * So that I can fix any errors I make in my answer.
 ### Deleting Answers
 * As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with the answer anywhere that answer appears.
-  * When I'm on the /questions/:id or /users/:id/answers /:id, pages:
+  * When I'm on the `/questions/:id` or `/users/:id/answers`, pages:
     * I can click "Delete" to permanently delete an answer I have posted.
      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
