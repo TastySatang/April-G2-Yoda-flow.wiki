@@ -56,8 +56,6 @@
     * I can click "Delete" to permanently delete a question I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-As an authorized user, I should be able to ask a question to the website about Star Wars. Other users can then answer my question. When I click "ask a question" a form should appear for me to fill out, then I can post that form's information to the database which then appears on the website.
-
 # User Story 4: Answers
 ### Create an Answer
 * As a logged in user, I want to be able to post new answer to an already posted question.
@@ -80,8 +78,6 @@ As an authorized user, I should be able to ask a question to the website about S
     * I can click "Delete" to permanently delete an answer I have posted.
      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-As an authorized user, I should be able to answer someone else's question about Star Wars. When I click "answer" on another users question, a form should appear for me to fill out, then I can post that form to the database which then appears on the website below a question as an answer.
-
 # User Story 5: Votes
 
 ### Upvoting Question or Answer
@@ -99,5 +95,3 @@ As an authorized user, I should be able to answer someone else's question about 
 
 ### Deleting Votes
 * If I click my upvote or downvote again it will unhighlight it and delete it from the database.
-
-As an authorized user, I should be able to upvote a question or answer I think is good. If I think a question or answer belongs in the sarlacc pit, I can downvote it. The amount of votes a question or answer has should appear to the side of the question or answer.
