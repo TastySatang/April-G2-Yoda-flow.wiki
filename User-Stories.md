@@ -34,10 +34,10 @@
 # Questions
 ### Create questions
 * As a logged in user, I want to be able to post new 
-  * When I'm on the `/questions` page:
+  * When I'm on the `/questions/new` page:
     * I can write and submit questions.
       * so that I can be the best Star Wars trivia player.
-### Viewing questions
+### Reading questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
   * When I'm on the `/` page: 
     * I can view the ten most recently posted questions
@@ -63,7 +63,7 @@
   * When I'm on the `/questions/:id` page:
     * I will have a form to submit an answer for that pages question
       * So that I can share my answers with my friends.
-### Viewing Answers
+### Reading Answers
 * As a logged in or logged out user, I want to be able to view all the answers of a given question.
   * When I'm on the `/questions:/id` page:
     * I can view all of the answers to that question and associated up/down votes.
