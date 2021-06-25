@@ -15,7 +15,7 @@ This landing page shows what the website is about, as well as a navigation bar w
 * `GET /`
 
 ## `/questions`
-This page displays the ten most recent questions and their votes, as well as a navigation bar with login/signup or logout buttons. Each question has an edit and delete button if it belongs to the currently logged in user. Also, logged in users can vote the questions on this page.
+This page displays the ten most recent questions and their votes, as well as a navigation bar with login/signup or logout buttons. Each question has an edit and delete button if it belongs to the currently logged in user. Also, logged in users can vote the questions on this page. If the user uses the search bar then the questions displayed here will be relevant to the searched term.
 * `GET /questions`
 
 ## `/questions/new`
