@@ -11,3 +11,4 @@ This web app uses the following API routes to dynamically update the page to cre
    * `DELETE /api/questions/:id/votes/:id`
    * `DELETE /api/answers/:id/votes/:id`
    * `PUT /api/answers/:id/votes/:id`
+   * `PUT /api/questions/:id/votes/:id`
