@@ -1,3 +1,4 @@
+# Users
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
@@ -30,7 +31,7 @@
         * So that I can easily log out to keep my information secure.
       * I can also click on the cancel button and be redirected to the home `/` page
 
-# User Story 3: Questions
+# Questions
 ### Create questions
 * As a logged in user, I want to be able to post new 
   * When I'm on the `/questions` page:
@@ -56,7 +57,7 @@
     * I can click "Delete" to permanently delete a question I have posted.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-# User Story 4: Answers
+# Answers
 ### Create an Answer
 * As a logged in user, I want to be able to post new answer to an already posted question.
   * When I'm on the `/questions/:id` page:
@@ -78,7 +79,7 @@
     * I can click "Delete" to permanently delete an answer I have posted.
      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-# User Story 5: Votes
+# Votes
 
 ### Upvoting Question or Answer
 * As an authorized user, I should be able to upvote a question or answer I think is good and it will highlight the upvote button. 
