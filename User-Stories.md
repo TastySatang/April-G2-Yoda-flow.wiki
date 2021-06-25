@@ -25,8 +25,10 @@
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can click on the logout button and be redirected to the log out page `/logout`.
+      * On the `/logout` page I can click on the logout button
+        * So that I can easily log out to keep my information secure.
+      * I can also click on the cancel button and be redirected to the home `/` page
 # User Story 3: Questions
 As an authorized user, I should be able to ask a question to the website about Star Wars. Other users can then answer my question. When I click "ask a question" a form should appear for me to fill out, then I can post that form's information to the database which then appears on the website.
 
