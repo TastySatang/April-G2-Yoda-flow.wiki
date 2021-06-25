@@ -39,11 +39,11 @@
       * so that I can be the best Star Wars trivia player.
 ### Reading questions
 * As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
-  * When I'm on the `/` page: 
+  * When I'm on the `/questions` page: 
     * I can view the ten most recently posted questions
       * So that I can browse the current Star Wars trivia
 * As a logged in or logged out user, I want to be able to view a specific questions.
-  * When I'm on the `/` page:
+  * When I'm on the `/questions` page:
     * I can search for questions that has already been asked
       * So that I don't have to ask and wait for others to answer my Star Wars question.
 ### Updating Questions	
@@ -80,6 +80,7 @@
      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 # Votes
+*Unauthorized users can view votes but will be redirected to the `/login` page if they try to vote
 
 ### Upvoting Question or Answer
 * As an authorized user, I should be able to upvote a question or answer I think is good and it will highlight the upvote button. 
