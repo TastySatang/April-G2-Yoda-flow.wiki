@@ -10,7 +10,7 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-## '/'
+## `/`
 This landing page shows what the website is about, as well as a navigation bar with login/signup or logout buttons. 
 * `GET /`
 
