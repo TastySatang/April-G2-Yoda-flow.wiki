@@ -59,5 +59,5 @@
 * `answerId` references `answer` table
 
 # Schema Image
-![schema img](https://i.imgur.com/6OrvhFf.png)
+![schema img](https://i.imgur.com/XewcrGM.png)
 
